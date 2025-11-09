@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "mssql1": {
+      "type": "mssql.local",
+      "connectionId": "ConnectionStrings:Robert_Eduard_Baranyai_Lab2Context"
+    }
+  }
+}
